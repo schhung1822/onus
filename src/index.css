@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Hide scrollbar utility for date pills */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.admin-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(63 63 70 / 0.8);
+  background: rgb(24 24 27 / 0.85);
+  padding: 0.75rem 0.875rem;
+  color: rgb(244 244 245);
+  font-size: 0.875rem;
+  outline: none;
+}
+
+.admin-input:focus {
+  border-color: rgb(249 115 22);
+  box-shadow: 0 0 0 1px rgb(249 115 22 / 0.7);
+}
+
+.admin-input::placeholder {
+  color: rgb(113 113 122);
+}
+
+.admin-primary {
+  display: inline-flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background: rgb(249 115 22);
+  padding: 0.75rem 1rem;
+  color: black;
+  font-size: 0.875rem;
+  font-weight: 800;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.admin-primary:hover {
+  background: rgb(251 146 60);
+}
+
+.admin-primary:active {
+  transform: scale(0.98);
+}

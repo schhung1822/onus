@@ -1,0 +1,6 @@
+{
+  "name": "Gym & Personal Training Booking",
+  "description": "Đặt lịch dịch vụ phòng tập và huấn luyện viên cá nhân nhanh chóng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
